@@ -1,34 +1,56 @@
-# Hi there, I'm Deli 👋
+<div align="center">
 
-I'm a **Mathematics–Computer Science student at UC San Diego**, interested in building and understanding intelligent systems. My current interests lie at the intersection of **machine learning, generative models, AI agents, and quantitative modeling**.
+# Deli Chen
 
-🌐 **[Personal Website](https://delichen1121.github.io/)**
+**Mathematics–Computer Science @ UC San Diego**
 
-## 🔭 What I'm Working On
-- 🖼️ Exploring **Diffusion Models & Image Processing**
-- 🤖 Building **AI Agents and LLM-powered applications**
-- 🧩 Experimenting with AI systems for **reasoning, evaluation, and interactive games**
+Machine Learning · Mathematical Optimization · Artificial Intelligence
 
-## 🧠 Research Interests
-- Deep Learning
-- Generative Models & Diffusion
-- LLM Agents
-- AI Evaluation & Reliability
-- Quantitative Machine Learning
+[![Personal Website](https://img.shields.io/badge/Personal_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://delichen1121.github.io/)
 
-## 🛠️ Tech Stack
-**Main Languages**
-`Python` `Java` `Html`
+</div>
+
+---
+
+## About Me
+
+I'm an undergraduate student at UC San Diego interested in the mathematical foundations of artificial intelligence and the development of intelligent systems.
+
+My goal is to understand how intelligent systems learn, reason, and generate — and how we can make them better.
+
+## Research Interests
+
+| Research Area | Focus |
+| :--- | :--- |
+| Generative AI | Diffusion Models & Image Editing |
+| Machine Learning | Deep Learning & Optimization |
+| Large Language Models | AI Agents & Reasoning |
+| Reliable AI | Evaluation & Reliability |
+
+## Current Endeavors
+
+- Exploring generative models and diffusion-based methods.
+- Building LLM-powered applications and interactive AI systems.
+- Studying mathematical optimization and machine learning foundations.
+
+## Technical Toolkit
+
+**Languages**
+
+`Python` `C` `Java` `HTML` `CSS`
 
 **Machine Learning**
+
 `PyTorch` `NumPy` `Pandas` `scikit-learn`
 
 **Development**
-`Git` `GitHub` `Conda` `Jupyter` `Vercel` `Base44`
 
-## 🌱 Currently Learning
-- Diffusion Models
-- Machine Learning Research Methodology
+`Git` `GitHub` `Conda` `Jupyter` `Vercel`
+
 ---
 
-> Always curious about how intelligent systems work — and how to make them work better!
+<div align="center">
+
+*Understanding intelligence through mathematics and computation.*
+
+</div>
